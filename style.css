@@ -1,0 +1,122 @@
+body{
+    background-color: #FFBFD6;
+}
+
+header {
+    background-color: #CED568; 
+    padding: 10px;
+    border-bottom: 6px solid #FF71A3; 
+   
+  }
+
+  img{
+    width: 380px;
+    height: 100px;
+  }
+
+  .conteudo {
+    display: flex;         
+    justify-content: center; 
+    gap: 0px;             
+    margin-top: 10px;
+  }
+
+  .setor {
+    padding: 20px;
+    border-radius: 12px;   
+    flex: 1;              
+    text-align: left;
+  }
+
+  .chibi{
+    padding-right: 50px;
+    height: 370px;
+    width: 340px;
+  }
+
+  .titulo{
+    padding-top: 30px;
+    padding-right: 100px;
+    height: 280px;
+    width: 700px;
+  }
+
+  .text{
+    height: 300px;
+    width: 800px;
+    padding-left: 400px;
+  }
+
+  .text2{
+    padding-top: 70px;
+    padding-right: 50px;
+    height: 400px;
+    width: 850px;
+  }
+
+  section{
+    text-align: center;
+  }
+
+  .contato{
+    padding-top: 100px;
+    height: 300px;
+    width: 1000px;
+  }
+
+  .rodape {
+    background: #CED568;   
+    padding: 50px;
+    border-top: 4px solid #FF71A3; 
+  }
+    
+
+    .container {
+  position: relative;
+  display: inline-block;
+}
+
+.bg {
+  padding-top: 40px;
+  display: block;
+  height: 400px;
+  width: 780px; 
+}
+
+
+.btn {
+  position: absolute;
+  background: #FFA2AE;         
+  border: 5px solid #E25C8C; 
+  border-radius: 15px;
+  padding: 8px 30px;
+  font-size: 30px;
+  font-weight: bold;
+  color: #ffffff;
+  cursor: pointer;
+  box-shadow: 0 10px 0 #ffffff;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+
+.btn-2024 {
+  top: 160px;   
+  left: 100px;
+}
+
+.btn-2025 {
+  top: 270px;  
+  left: 200px;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}

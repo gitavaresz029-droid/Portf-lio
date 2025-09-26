@@ -1,0 +1,51 @@
+body{
+    background-color: #FFBFD6;
+}
+
+header {
+    background-color: #CED568; 
+    padding: 10px;
+    border-bottom: 6px solid #FF71A3; 
+   
+  }
+
+  img{
+    width: 380px;
+    height: 100px;
+  }
+
+.prot1{
+    padding-top: 50px;
+    padding-left: 50px;
+    height: 500px;
+    width: 1200px;
+}
+
+.prot2{
+    padding-top: 50px;
+     padding-left: 70px;
+    height: 700px;
+    width: 1200px;
+}
+
+.prot3{
+     padding-top: 50px;
+     padding-left: 70px;
+    height: 700px;
+    width: 1200px;
+
+}
+
+.prot4{
+     padding-top: 50px;
+     padding-left: 70px;
+    height: 800px;
+    width: 1100px;
+
+}
+
+.rodape {
+    background: #CED568;   
+    padding: 70px;
+    border-top: 4px solid #FF71A3; 
+  }
